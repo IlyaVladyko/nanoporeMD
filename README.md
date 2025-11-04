@@ -1,6 +1,6 @@
 # nanoporeMD
 
-Master's laboratory work for Nanobiomodelling course. Here're output files from MD computations and their analysis. 
+This Master's laboratory work for the Nanobiomodeling course demonstrates the main outputs of the Molecular Dynamics simulation practice. 
 
 During the lab, the following steps were made: 
 - Build atomic STRUCTURE and TOPOLOGY of the nanopore sensing device which is made of 3 elements: a single-layer MoS2 nanoporous membrane, a peptide made of sequence AADAAR,an electrolyte made of water molecules & 1M KCl. 
